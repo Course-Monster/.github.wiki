@@ -1,6 +1,6 @@
 # Course Monster Wiki Page on GitHub
 
-![Course Monster Logo](https://example.com/coursemonsterlogo.png)
+![course monster](https://github.com/Course-Monster/.github/assets/126121348/26d8b91f-858c-405e-973b-9f99c809ed8f)
 
 *Empowering Learners in the Digital Age*
 
